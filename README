@@ -2,9 +2,20 @@
 
 Análise em SQL de uma base pública de saúde e atividade física, para responder perguntas de negócio e de saúde.
 
-## Base de dados
-- Fonte: [nome e link da base no Kaggle]
-- Ferramenta: MySQL Workbench
+##Objetivo:
 
-## Perguntas respondidas
+## Base de dados:
+- Fonte: Age Prediction - https://www.kaggle.com/datasets/pooriamst/age-prediction/data
+- Ferramenta: MySQL Workbench
+- Dicionário de variáveis: [CDC NHANES 2013-2014](https://wwwn.cdc.gov/nchs/nhanes/search/DataPage.aspx?Cycle=2013-2014)
+- Ferramenta: MySQL Workbench
+- Tamanho: 2.278 linhas e 10 colunas
+
+## Observações sobre a base:
+- A coluna Age_group indica apenas "senior" (65 anos ou mais) ou "não senior". O rótulo "Adult" inclui pessoas de 12 a 64 anos.
+- A descrição da coluna PAQ605 diverge entre o Kaggle (atividade física na semana) e o dicionário da CDC (atividade vigorosa no trabalho). Por isso, ela não é o eixo principal das análises.
+- O status de diabetes é autorrelatado (a pessoa disse se um médico já diagnosticou).
+## Decisões tomadas:
+
+## Perguntas e resultados:
 (será preenchido conforme o projeto avança)
