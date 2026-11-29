@@ -1,0 +1,10 @@
+# Projeto 1: SQL com dados de saúde
+
+Análise em SQL de uma base pública de saúde e atividade física, para responder perguntas de negócio e de saúde.
+
+## Base de dados
+- Fonte: [nome e link da base no Kaggle]
+- Ferramenta: MySQL Workbench
+
+## Perguntas respondidas
+(será preenchido conforme o projeto avança)
